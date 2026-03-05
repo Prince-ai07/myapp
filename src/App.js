@@ -5,6 +5,7 @@ import Firstcomponent from './components/Firstcomponent';
 import Fourthcomponent from './components/Fourthcomponent';
 import Help from './components/Help';
 import Secondcomponent from './components/Secondcomponent';
+import Sixthcomponent from './components/Sixthcomponent';
 import Thirdcomponent from './components/Thirdcomponent';
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
         <Thirdcomponent/>
         <Fourthcomponent/>
         <Fifthcomponent/>
+        <Sixthcomponent/>
 
     </div>
   );
